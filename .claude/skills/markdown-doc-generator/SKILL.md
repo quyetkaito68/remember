@@ -122,6 +122,8 @@ Dùng khi user muốn viết bài mới cho REMEMBER knowledge base (trigger: "v
 - Table đúng header separator
 - List dùng `-` nhất quán, indent 2 spaces
 - Note/Warning tách riêng
+- Giúp người đọc quét nhanh: mỗi section có 1-3 ý trọng tâm, ưu tiên heading/bảng/checklist và `**bold**`; chỉ dùng `<mark>...</mark>` cho kết luận hoặc giá trị cần nhớ
+- Dùng màu semantic có chừng mực: `<span class="text-critical">...</span>`, `text-warning`, `text-success`, `text-info`; không dùng inline style, không tô nguyên đoạn, và không dựa riêng vào màu để truyền tải ý nghĩa
 - Loại bỏ redundant, giữ đủ ý
 
 **Ghi đè file gốc hoặc tạo file mới.**

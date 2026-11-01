@@ -88,6 +88,33 @@ a:not(.header-anchor) {
   font-weight: 400;
 }
 
+.vp-doc mark {
+  padding: 0.05em 0.25em;
+  border-radius: 0.2em;
+  background-color: var(--vp-c-yellow-soft);
+  color: var(--vp-c-yellow-1);
+}
+
+.vp-doc .text-critical {
+  color: var(--vp-c-danger-1);
+  font-weight: 600;
+}
+
+.vp-doc .text-warning {
+  color: var(--vp-c-warning-1);
+  font-weight: 600;
+}
+
+.vp-doc .text-success {
+  color: var(--vp-c-green-1);
+  font-weight: 600;
+}
+
+.vp-doc .text-info {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+}
+
 @media (max-width: 768px) {
   .vp-breadcrumbs ul {
     gap: 0.2rem;

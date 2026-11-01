@@ -44,6 +44,8 @@ order: 1                           # TÙY CHỌN — vị trí sidebar (mặc đ
 - Dùng `<!-- comment -->` để chứa hướng dẫn cho AI agent (xoá khi hoàn thành)
 - ASCII diagram dùng ```text
 - Table format: `| header | header |` + `|--------|--------|`
+- Làm nổi bật có chọn lọc: `**bold**` cho ý chính, `<mark>...</mark>` cho kết luận; có thể dùng `<span class="text-critical">...</span>`, `text-warning`, `text-success`, `text-info` khi màu semantic thực sự giúp phân loại
+- Không dùng inline style hoặc tô màu đoạn dài; nội dung phải vẫn rõ nghĩa khi không có màu
 
 ### Đặt tên file
 

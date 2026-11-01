@@ -49,7 +49,8 @@ Browser:
 - All markdown files use frontmatter: `title`, `description`, `tags`, `category`, `updated`, `order`.
 - `title` phải **ngắn gọn, tối đa 5 từ** (hiển thị trực tiếp ở sidebar & nav). `generate-toc.js` sẽ cảnh báo khi title dài hơn 5 từ.
 - `order` in frontmatter controls sidebar sort position.
-- Create `index.md` in a folder to make it appear in the top nav bar.
+- Create `index.md` in a root-level folder to make it appear in the top nav bar.
+- When a topic folder contains multiple Markdown documents, add an `index.md` with a custom `title` and links to its documents. The sidebar uses it as the parent item's label and destination; it is not listed as a child item.
 
 ## Markdown Templates
 

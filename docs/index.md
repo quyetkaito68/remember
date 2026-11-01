@@ -78,6 +78,16 @@ description: "Bảng mục lục toàn bộ kiến thức"
   - [1.FrontEnd](/developer/1-front-end/) -- "Ghi chú về các công cụ và kiến thức frontend"
   - [NPM Dependencies](/developer/1-front-end/dependencies) -- "Phân biệt dependencies, devDependencies, peerDependencies và chẩn đoán lỗi cài đặt, resolve thư viện bằng npm"
   - [NPM Version Ranges](/developer/1-front-end/dependencies-version) -- "Cách đọc Semantic Versioning, hiểu version range trong package.json và kiểm soát phiên bản npm thực sự cài"
+- **3 Caching**
+  - [3.Caching](/developer/3-caching/) -- "Mục lục kiến thức về cache trên frontend, CDN và backend"
+  - [Tổng Quan Cache](/developer/3-caching/cache-overview) -- "Tổng quan cache trên browser, CDN và backend; cách chọn nơi lưu, chiến lược cập nhật và lỗi thường gặp"
+  - [localStorage Cache](/developer/3-caching/localstorage-cache) -- "Cơ chế lưu trữ, vị trí dữ liệu, giới hạn, bảo mật và cách dùng localStorage làm cache an toàn"
+  - [sessionStorage Cache](/developer/3-caching/sessionstorage-cache) -- "Phạm vi theo tab, vòng đời và cách dùng sessionStorage cho trạng thái tạm phía browser"
+  - [IndexedDB Cache](/developer/3-caching/indexeddb-cache) -- "Lưu cache phía browser với IndexedDB: transaction, quota, version schema và xử lý lỗi"
+  - [Browser HTTP Cache](/developer/3-caching/browser-http-cache) -- "Cách browser cache HTTP response trên memory hoặc disk qua Cache-Control, validator và cache key"
+  - [CDN Cache](/developer/3-caching/cdn-cache) -- "Cache ở CDN/Cloudflare: cache key, TTL, purge, cache riêng tư và cách debug"
+  - [Backend Memory Cache](/developer/3-caching/backend-memory-cache) -- "Cache trong RAM của process backend: latency, giới hạn instance, eviction và cache stampede"
+  - [Redis Cache](/developer/3-caching/redis-cache) -- "Dùng Redis làm distributed cache: key, TTL, invalidation, eviction và vận hành khi Redis lỗi"
 - **Browser Extensions**
   - [Tổng Quan Browser Extension](/developer/browser-extensions/browser-extension-overview) -- Giới thiệu toàn diện về browser extension — kiến trúc, khả năng, hạn chế, framework và stack phát triển năm 2026
   - [Hướng Dẫn Phát Triển & Publish Browser Extension](/developer/browser-extensions/browser-extension-dev-guide) -- Cách cấu trúc project, test tại local, và publish extension lên Chrome Web Store, Firefox Add-ons, Edge Add-ons
