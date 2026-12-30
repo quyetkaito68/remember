@@ -10,8 +10,8 @@ echo.
 ipconfig | findstr /i "IPv4 Default"
 echo.
 
-%PS% "Write-Host '===== 2. KIEM TRA ROUTER (192.168.0.1) =====' -ForegroundColor Cyan"
-ping -n 1 192.168.0.1 >nul 2>&1
+%PS% "Write-Host '===== 2. KIEM TRA ROUTER (192.168.0.51) =====' -ForegroundColor Cyan"
+ping -n 1 192.168.0.51 >nul 2>&1
 if errorlevel 1 (
     %PS% "Write-Host '[LOI] Khong ping duoc router.' -ForegroundColor Red; Write-Host '   Kiem tra: cap mang / Wifi da ket noi chua, router da bat nguon chua, card mang da bat chua.' -ForegroundColor DarkGray"
     set "ROUTER_OK=0"

@@ -83,13 +83,21 @@ function buildSidebar(directory, route = '') {
 
     if (entry.isDirectory()) {
       const childItems = buildSidebar(entryPath, path.posix.join(route, entry.name))
-      if (childItems.length === 0) continue
-
       const indexFile = path.join(entryPath, 'index.md')
       const metadata = fs.existsSync(indexFile) ? readFrontmatter(indexFile) : {}
       if (metadata.hideFromSidebar === 'true') continue
       const text = metadata.title || humanize(entry.name)
       const icon = route === '' ? (metadata.icon || iconByDir[entry.name] || '') : ''
+      if (childItems.length === 0) {
+        if (fs.existsSync(indexFile)) {
+          groups.push({
+            text: icon ? `${icon} ${text}` : text,
+            link: `${normalizeLink(`/${route}/${entry.name}/`)}/`,
+          })
+        }
+        continue
+      }
+
       const group = {
         text: icon ? `${icon} ${text}` : text,
         collapsed: true,

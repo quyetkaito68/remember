@@ -66,6 +66,7 @@ description: "Bảng mục lục toàn bộ kiến thức"
   - [Get database size](/database/mysql/get-size-database) -- Truy vấn lấy kích thước dữ liệu, index và tổng dung lượng của từng bảng trong database MySQL.
   - [Kiểm tra Collation MySQL](/database/mysql/kiem-tra-collation) -- Hướng dẫn xác định các bảng và cột trong MySQL không dùng collation utf8mb4_0900_as_ci.
   - [Illegal mix of collations](/database/mysql/xu-ly-collation-mix) -- Nguyên nhân, chẩn đoán và cách xử lý khi gặp tình trạng mix collation (connection/session, biến user-defined, TEXT vs VARCHAR).
+  - [MySQL trả GUID dạng VARCHAR](/database/mysql/stored-procedure-char-guid) -- Ghi lại lỗi C# parse GUID khi stored procedure trả biến CHAR(36) dưới dạng VARCHAR(36).
   - [Backup MySQL Database với mysqldump](/database/mysql/0-backup/dump-database) -- Script dump database MySQL tự động backup cấu trúc, procedures và triggers.
   - [Restore MySQL Database](/database/mysql/1-restore/restore-database) -- Khôi phục database MySQL từ file dump .sql bằng command mysql.
   - [Lỗi retrieval of the rsa public key is not enabled for insecure connections](/database/mysql/loi-retrieval-of-the-rsa-public-key-is-not-enabled-for-insecure-connections) -- Nguyên nhân và cách khắc phục lỗi RSA public key trong MySQL khi kết nối không an toàn.
@@ -88,6 +89,10 @@ description: "Bảng mục lục toàn bộ kiến thức"
   - [CDN Cache](/developer/3-caching/cdn-cache) -- "Cache ở CDN/Cloudflare: cache key, TTL, purge, cache riêng tư và cách debug"
   - [Backend Memory Cache](/developer/3-caching/backend-memory-cache) -- "Cache trong RAM của process backend: latency, giới hạn instance, eviction và cache stampede"
   - [Redis Cache](/developer/3-caching/redis-cache) -- "Dùng Redis làm distributed cache: key, TTL, invalidation, eviction và vận hành khi Redis lỗi"
+- **Authentication**
+  - [Authentication](/developer/authentication/) -- "Bản chất, luồng xác thực danh tính và cách chọn session, token, OAuth/OIDC"
+- **Authorization**
+  - [Authorization](/developer/authorization/) -- "Bản chất phân quyền, mô hình kiểm soát truy cập và checklist thực thi"
 - **Browser Extensions**
   - [Tổng Quan Browser Extension](/developer/browser-extensions/browser-extension-overview) -- Giới thiệu toàn diện về browser extension — kiến trúc, khả năng, hạn chế, framework và stack phát triển năm 2026
   - [Hướng Dẫn Phát Triển & Publish Browser Extension](/developer/browser-extensions/browser-extension-dev-guide) -- Cách cấu trúc project, test tại local, và publish extension lên Chrome Web Store, Firefox Add-ons, Edge Add-ons
